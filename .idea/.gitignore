@@ -1,0 +1,13 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+target/
+.idea/
+*.iml
+*.class
+*.jar
+floats.txt
+integers.txt
+strings.txt
+in1.txt
+in2.txt
